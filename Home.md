@@ -2,6 +2,10 @@ Welcome to the next wiki! Be welcome to share the cool things you do with Next.
 
 You can share links to your configuration file, to articles, etc, *however* please don't paste code, as it can quickly rot.
 
+For notice, the Next manual is here: https://github.com/atlas-engineer/next/blob/master/documents/MANUAL.org
+
+If you created nice command or hooks, you are also warmly invited to add it to our [extensions file](https://github.com/atlas-engineer/next/blob/12ca0ad33c5c89b8e28b3b89f299c2d10b2c9370/documents/EXTENSION.org) via a pull request. The benefits is that repository watchers will be notified about it, we'll ship it to the official documentation, and it gives us a chance to maintain the code. Thanks!
+
 ## Configuration files
 
 These should be under version control. If not, please precise.

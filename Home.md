@@ -1,4 +1,4 @@
-Welcome to the next wiki! Be welcome to share the cool things you do with Next.
+Welcome to the next wiki! You are invited to share the cool things you do with Next.
 
 You can share links to your configuration file, to articles, etc, *however* please don't paste code, as it can quickly rot.
 

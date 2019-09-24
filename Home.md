@@ -6,16 +6,14 @@ You can share links to your configuration file, to articles, etc, *however* plea
 
 These should be under version control. If not, please precise.
 
-A quick summary is required.
+A quick summary is required. Did you create new commands, new hooks?
 
 You can put yours at the top, allow yourself to shine !
 
 - [vindarel/next-init.lisp](https://github.com/vindarel/next-init.lisp) - written in literate programming style with the erudite library. Some configuration (open videos with mpv,…), some hooks that need to mature.
 
-
 ## Articles
 
-Please mention the Next version the article is about, and mention the language if not english.
 
 ### Next 1.3.2
 

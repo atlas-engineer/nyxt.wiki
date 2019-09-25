@@ -21,6 +21,8 @@ You can put yours at the top, allow yourself to shine !
 
 ### Next 1.3.2
 
+- [french] https://linuxfr.org/users/dzecniv/journaux/next-browser-1-3-2-reagir-aux-evenements-avec-les-hooks-paquet-debian-tout-frais-et-plus-encore
+
 ### Next 1.3.1
 
 - [french] https://linuxfr.org/users/dzecniv/journaux/navigateur-next-1-3-1-ameliorations-du-minibuffer-du-support-pour-de-multiples-plateformes-etc

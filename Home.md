@@ -2,19 +2,19 @@ Welcome to the Next wiki! You are invited to share the cool things you do with N
 
 You can share links to your configuration file, to articles, etc, *however* please don't paste code, as it can quickly rot.
 
-For notice, the Next manual is here: https://github.com/atlas-engineer/next/blob/master/documents/MANUAL.org
+Refer to the Next manual here: https://github.com/atlas-engineer/next/blob/master/documents/MANUAL.org
 
-If you created nice command or hooks, you are also warmly invited to add it to our [extensions file](https://github.com/atlas-engineer/next/blob/12ca0ad33c5c89b8e28b3b89f299c2d10b2c9370/documents/EXTENSION.org) via a pull request. The benefits is that repository watchers will be notified about it, we'll ship it to the official documentation, and it gives us a chance to maintain the code. Thanks!
+If you created nice commands or hooks, you are also warmly invited to add it to our [extensions file](https://github.com/atlas-engineer/next/blob/12ca0ad33c5c89b8e28b3b89f299c2d10b2c9370/documents/EXTENSION.org) via a pull request. The benefits is that repository watchers will be notified about it, we'll ship it to the official documentation, and it gives us a chance to maintain the code. Thanks!
 
 ## Configuration files
 
-These should be under version control. If not, please precise.
+These should be under version control. If not, please mention it.
 
 A quick summary is required. Did you create new commands, new hooks?
 
 You can put yours at the top, allow yourself to shine !
 
-- [vindarel/next-init.lisp](https://github.com/vindarel/next-init.lisp) - written in literate programming style with the erudite library. Some configuration (open videos with mpv,…), some hooks that need to mature.
+- [vindarel/next-init.lisp](https://github.com/vindarel/next-init.lisp) - written in literate programming style with the erudite library. Some configuration (open videos with mpv, …), some hooks that need to mature.
 
 ## Articles
 

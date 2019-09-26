@@ -8,8 +8,8 @@ If you created nice commands or hooks, you are also warmly invited to add it to 
 
 You can also come chat to these places:
 
-- our subreddit: https://www.reddit.com/r/next_browser/
-- #next-browser on Freenode
+- our [subreddit](https://www.reddit.com/r/next_browser/)
+- #next-browser on Freenode IRC
 
 ## Configuration files
 

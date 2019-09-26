@@ -6,6 +6,11 @@ Refer to the Next manual here: https://github.com/atlas-engineer/next/blob/maste
 
 If you created nice commands or hooks, you are also warmly invited to add it to our [extensions file](https://github.com/atlas-engineer/next/blob/12ca0ad33c5c89b8e28b3b89f299c2d10b2c9370/documents/EXTENSION.org) via a pull request. The benefits is that repository watchers will be notified about it, we'll ship it to the official documentation, and it gives us a chance to maintain the code. Thanks!
 
+You can also come chat to these places:
+
+- our subreddit: https://www.reddit.com/r/next_browser/
+- #next-browser on Freenode
+
 ## Configuration files
 
 These should be under version control. If not, please mention it.

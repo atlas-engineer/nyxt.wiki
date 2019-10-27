@@ -19,7 +19,7 @@ A quick summary is required. Did you create new commands, new hooks?
 
 You can put yours at the top, allow yourself to shine !
 - [tviti/next-cfg](https://github.com/tviti/next-cfg) - organize bookmarks into different files + primitive bookmark version controlling/synchronization via git
-- [vindarel/next-init.lisp](https://github.com/vindarel/next-init.lisp) - written in literate programming style with the erudite library. Some configuration (open directories with emacsclient, videos with mpv, …), some hooks that need to mature.
+- [vindarel/next-init.lisp](https://github.com/vindarel/next-init.lisp) - written in literate programming style with the erudite library. Some configuration (open directories with emacsclient, videos with mpv, …), a command to save the currently playing song on FIP radio to a text file, some hooks that need to mature.
 
 ## Articles
 

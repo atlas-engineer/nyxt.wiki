@@ -48,7 +48,7 @@ write `(declaim (sb-ext:muffle-conditions warning))` and then `0`.
 
 It should succesfully build now and you can find next binaries in `~/.local/usr/local/bin/` directory.
 
-# How to run
+# How to run from Bash
 ```
 export $(dbus-launch) && ~/.local/usr/local/bin/next
 ```

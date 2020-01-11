@@ -12,6 +12,7 @@ sudo dnf install webkit2gtk3-devel -y
 cd ~/.quicklisp/local-projects/next
 make install NEXT_INTERNAL_QUICKLISP=false DESTDIR=/home/<homedir>/.local LISP=/home/<homedir>/.local/bin/sbcl` LISP_FLAGS=
 ```
+If you get problem with asdf loading packages you may enter `(ql:quickload :<PACKAGE>)` and hit 4th restart repeatedly. I had to do it for like 10 packages.
 
 When you see
 ```

@@ -52,3 +52,24 @@ It should succesfully build now and you can find next binaries in `~/.local/usr/
 ```
 export $(dbus-launch) && ~/.local/usr/local/bin/next
 ```
+
+# How to run from CL
+```lisp
+(ql:quickload :cl-ppcre)
+(ql:quickload :next)
+
+(defun dbus-launch ()
+  (let* ((envs-raw (uiop/run-program:run-program "dbus-launch" :output '(:string :stripped t)))
+	 (envs-strings (cl-ppcre:split #\Newline envs-raw))
+	 (envs nil))
+    (dolist (es envs-strings)
+      (pushnew
+       (cl-ppcre:split "=" es :limit 2)
+       envs))
+    (loop for (env val) in envs do
+	 (setf (uiop/os:getenv env) val))))
+
+(defun run-next ()
+  (dbus-launch)
+  (next:start)
+```
